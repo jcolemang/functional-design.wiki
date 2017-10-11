@@ -19,7 +19,7 @@ formats into the Company X format.
 
 Here is an example UML for a theoretical implementation:
 
-[[file:lab1-1-design.png][Example Java UML]]
+[[file:images/lab1-1-design.png][Example Java UML]]
 
 Fortunately, this implementation translates very well into a language such as
 Haskell. The interface describing an algorithm is describing a function
