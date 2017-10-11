@@ -24,11 +24,10 @@ of drinks from existing options, and has room for new drinks options?
 Lastly, each drink has a cost and a description, built from the sums
 of a drink's component costs and descriptions. XX fill out more
 
-
 Here is an example UML for a theoretical implementation:
 XX make/get UML
 
-[[file:lab1-1-design.png][Example Java UML]]
+[[file:images/decorator-java.png][Example Java UML]]
 
 This sample design translates well enough from object-oriented to functional.
 Note the "well enough." There are some drawbacks that we shall discuss soon...

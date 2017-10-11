@@ -1,4 +1,4 @@
-#+TITLE: The Strategy Pattern
+#+TITLE: The Template Pattern
 #+AUTHOR: Sabrina Wicker
 
 The template pattern is used to encapsulate algorithms and
